@@ -2,6 +2,7 @@ import { useLang } from "@/contexts/LanguageContext";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, Globe } from "lucide-react";
 import { useState } from "react";
+import logo from "@/assets/logo.png";
 
 const Navbar = () => {
   const { t, toggleLang, lang } = useLang();
