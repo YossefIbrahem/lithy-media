@@ -10,9 +10,7 @@ const Footer = () => {
       <div className="container">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-gold-gradient font-display text-xl font-bold mb-4">
-              {t("LUXE FILMS", "لوكس فيلمز")}
-            </h3>
+            <img src={logo} alt="Laila Media Coverage" className="h-12 w-auto object-contain mb-4" />
             <p className="text-muted-foreground text-sm leading-relaxed">
               {t(
                 "Premium wedding media coverage in Egypt. Capturing your most beautiful moments.",
