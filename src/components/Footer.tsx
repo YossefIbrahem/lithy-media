@@ -1,5 +1,6 @@
 import { useLang } from "@/contexts/LanguageContext";
 import { Instagram, Phone, Mail } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const Footer = () => {
   const { t } = useLang();
