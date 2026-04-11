@@ -17,7 +17,7 @@ const HeroSection = () => {
         <div className="mb-6">
           <div className="inline-block px-4 py-1.5 border border-primary/40 rounded-full mb-6">
             <span className="text-primary text-xs uppercase tracking-[0.3em] font-medium">
-              {t("Premium Wedding Coverage", "تغطية أفراح فاخرة")}
+              {t("Premium Wedding Coverages", "تغطية أفراح فاخرة")}
             </span>
           </div>
         </div>
