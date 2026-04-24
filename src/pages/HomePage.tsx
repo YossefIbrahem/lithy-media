@@ -1,13 +1,22 @@
 import { useLang } from "@/contexts/LanguageContext";
 import { Link } from "react-router-dom";
 import { Smartphone, Camera, Film, Star } from "lucide-react";
-import heroImage from "@/assets/hero-wedding.jpg";
+import heroImage from "@/assets/Test.jpg";
+import portfolio1 from "@/assets/p2.png";
+import portfolio2 from "@/assets/p3.png";
+import portfolio3 from "@/assets/p4.png";
+import portfolio4 from "@/assets/p5.png";
+import portfolio5 from "@/assets/p6.png";
+import portfolio6 from "@/assets/p7.png";
+import portfolio7 from "@/assets/p8.png";
+import portfolio8 from "@/assets/p9.png";
+import portfolio9 from "@/assets/p10.png";
 
 const HeroSection = () => {
   const { t } = useLang();
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${heroImage})` }}
@@ -98,11 +107,10 @@ const ServicesSection = () => {
 const PortfolioSection = () => {
   const { t } = useLang();
 
-  // Placeholder Instagram post IDs - replace with real ones
-  const postIds = [
-    "CExample1", "CExample2", "CExample3",
-    "CExample4", "CExample5", "CExample6",
-    "CExample7", "CExample8", "CExample9",
+  const portfolioImages = [
+    portfolio1, portfolio2, portfolio3,
+    portfolio4, portfolio5, portfolio6,
+    portfolio7, portfolio8, portfolio9,
   ];
 
   return (
@@ -118,23 +126,15 @@ const PortfolioSection = () => {
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {postIds.map((id, i) => (
-            <div key={i} className="aspect-square bg-secondary rounded-lg overflow-hidden flex items-center justify-center border border-border">
-              <div className="text-center p-6">
-                <Camera className="w-10 h-10 text-primary/40 mx-auto mb-3" />
-                <p className="text-xs text-muted-foreground">
-                  {t("Instagram Post", "منشور إنستجرام")}
-                </p>
-                <p className="text-xs text-muted-foreground/60 mt-1">
-                  {t("Replace with real post ID", "استبدل بمعرف المنشور الحقيقي")}
-                </p>
-              </div>
+          {portfolioImages.map((image, i) => (
+            <div key={i} className="aspect-square bg-secondary rounded-lg overflow-hidden border border-border hover:border-primary/40 transition-all">
+              <img src={image} alt={`Portfolio item ${i + 1}`} className="w-full h-full object-cover hover:scale-105 transition-transform duration-300" />
             </div>
           ))}
         </div>
         <div className="text-center mt-10">
           <a
-            href="https://instagram.com"
+            href="https://www.instagram.com/lithy_media_coverage?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors text-sm font-medium"

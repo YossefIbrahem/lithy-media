@@ -33,10 +33,10 @@ const Footer = () => {
               {t("Contact", "تواصل معنا")}
             </h4>
             <div className="flex flex-col gap-3 text-sm text-muted-foreground">
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
+              <a href="https://www.instagram.com/lithy_media_coverage?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
                 <Instagram className="w-4 h-4" /> Instagram
               </a>
-              <a href="https://wa.me/201000000000" className="flex items-center gap-2 hover:text-primary transition-colors">
+              <a href="https://wa.me/201025442511" className="flex items-center gap-2 hover:text-primary transition-colors">
                 <Phone className="w-4 h-4" /> WhatsApp
               </a>
               <a href="mailto:info@luxefilms.com" className="flex items-center gap-2 hover:text-primary transition-colors">

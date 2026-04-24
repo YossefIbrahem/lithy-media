@@ -17,7 +17,7 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/40 backdrop-blur-lg border-b border-primary/10 shadow-lg">
       <div className="container flex items-center justify-between h-16">
         <Link to="/" className="h-[64px] w-[72px]">
           <img src={logo} alt="Lithy Media Coverage" className="h-full w-auto object-contain" />
@@ -29,8 +29,8 @@ const Navbar = () => {
             <Link
               key={link.to}
               to={link.to}
-              className={`text-sm font-medium tracking-wide uppercase transition-colors hover:text-primary ${
-                location.pathname === link.to ? "text-primary" : "text-muted-foreground"
+              className={`text-sm font-medium tracking-wide uppercase transition-colors ${
+                location.pathname === link.to ? "text-primary" : "text-muted-foreground hover:text-primary"
               }`}
             >
               {link.label}
@@ -64,8 +64,8 @@ const Navbar = () => {
                 key={link.to}
                 to={link.to}
                 onClick={() => setMenuOpen(false)}
-                className={`text-sm font-medium tracking-wide uppercase transition-colors hover:text-primary ${
-                  location.pathname === link.to ? "text-primary" : "text-muted-foreground"
+                className={`text-sm font-medium tracking-wide uppercase transition-colors ${
+                  location.pathname === link.to ? "text-primary" : "text-muted-foreground hover:text-primary"
                 }`}
               >
                 {link.label}

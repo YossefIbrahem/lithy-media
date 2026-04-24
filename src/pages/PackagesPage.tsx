@@ -38,7 +38,6 @@ const packages: PackageData[] = [
         details: [
           { en: "Coverage: up to 6 hours", ar: "مدة التغطية: حتى 6 ساعات" },
           { en: "High-quality mobile photo & video coverage", ar: "تصوير فيديو وصور بالموبايل بجودة عالية" },
-          { en: "Edited photos included", ar: "الصور بعد التعديل" },
           { en: "From 3 to 5 Reels", ar: "من 3 إلى 5 ريلز" },
           { en: "Online delivery within 7 days", ar: "تسليم أونلاين خلال 7 أيام" },
         ],
@@ -53,7 +52,6 @@ const packages: PackageData[] = [
         details: [
           { en: "Coverage: up to 12 hours", ar: "مدة التغطية: حتى 12 ساعة" },
           { en: "High-quality mobile photo & video coverage", ar: "تصوير فيديو وصور بالموبايل بجودة عالية" },
-          { en: "Edited photos included", ar: "الصور بعد التعديل" },
           { en: "From 4 to 7 Reels", ar: "من 4 إلى 7 ريلز" },
           { en: "Online delivery within 7 days", ar: "تسليم أونلاين خلال 7 أيام" },
         ],
@@ -62,6 +60,35 @@ const packages: PackageData[] = [
         noteEn: "Transportation not included",
         noteAr: "لا يشمل الانتقال",
       },
+       {
+        nameEn: "Professional Camera Half Day Package",
+        nameAr: "باقة كاميرا احترافية نصف يوم",
+        details: [
+          { en: "Coverage: up to 6 hours", ar: "مدة التغطية: حتى 6 ساعات" },
+          { en: "High-quality Professional Camera photography & Videography", ar: "تصوير فيديو وصور احترافية بكاميرات احترافيه و بجودة عالية" },
+
+          { en: "From 4 to 7 Reels", ar: "من 4 إلى 7 ريلز" },
+        ],
+        priceEn: "9,000 EGP",
+        priceAr: "٩٬٠٠٠ ج.م",
+        noteEn: "Transportation not included",
+        noteAr: "لا يشمل الانتقال",
+      },
+        {
+        nameEn: "Professional Camera Full Day Package",
+        nameAr: "باقة كاميرا احترافية يوم كامل",
+        details: [
+          { en: "Coverage: up to 12 hours", ar: "مدة التغطية: حتى 12 ساعة" },
+          { en: "High-quality Professional Camera photography & Videography", ar: "تصوير فيديو وصور احترافية بكاميرات احترافيه و بجودة عالية" },
+
+          { en: "From 4 to 7 Reels", ar: "من 4 إلى 7 ريلز" },
+        ],
+        priceEn: "12,000 EGP",
+        priceAr: "١٢٬٠٠٠ ج.م",
+        noteEn: "Transportation not included",
+        noteAr: "لا يشمل الانتقال",
+      },
+        
     ],
   },
   {
@@ -77,20 +104,20 @@ const packages: PackageData[] = [
       { en: "Online gallery delivery", ar: "تسليم عبر معرض أونلاين" },
     ],
   },
-  {
-    nameEn: "Cinematic Videography",
-    nameAr: "تصوير سينمائي",
-    descEn: "Professional cinematic wedding video production with color grading and music editing.",
-    descAr: "إنتاج فيديو زفاف سينمائي احترافي مع تصحيح ألوان ومونتاج موسيقي.",
-    details: [
-      { en: "Sony FX3 / A7SIII cameras", ar: "كاميرات Sony FX3 / A7SIII" },
-      { en: "Professional gimbals", ar: "جيمبال احترافي" },
-      { en: "Drone footage (optional)", ar: "تصوير بالدرون (اختياري)" },
-      { en: "3–5 minute highlight film", ar: "فيلم هايلايت 3-5 دقائق" },
-      { en: "Full wedding video", ar: "فيديو الزفاف الكامل" },
-      { en: "Professional color grading", ar: "تصحيح ألوان احترافي" },
-    ],
-  },
+  // {
+  //   nameEn: "Cinematic Videography",
+  //   nameAr: "تصوير سينمائي",
+  //   descEn: "Professional cinematic wedding video production with color grading and music editing.",
+  //   descAr: "إنتاج فيديو زفاف سينمائي احترافي مع تصحيح ألوان ومونتاج موسيقي.",
+  //   details: [
+  //     { en: "Sony FX3 / A7SIII cameras", ar: "كاميرات Sony FX3 / A7SIII" },
+  //     { en: "Professional gimbals", ar: "جيمبال احترافي" },
+  //     { en: "Drone footage (optional)", ar: "تصوير بالدرون (اختياري)" },
+  //     { en: "3–5 minute highlight film", ar: "فيلم هايلايت 3-5 دقائق" },
+  //     { en: "Full wedding video", ar: "فيديو الزفاف الكامل" },
+  //     { en: "Professional color grading", ar: "تصحيح ألوان احترافي" },
+  //   ],
+  // },
   {
     nameEn: "Full Wedding Package",
     nameAr: "باقة الزفاف الكاملة",

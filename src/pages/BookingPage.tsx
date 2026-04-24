@@ -22,8 +22,8 @@ const BookingPage = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     // Build WhatsApp message
-    const msg = `Name: ${formData.name}%0APhone: ${formData.phone}%0AEmail: ${formData.email}%0AEvent Date: ${formData.eventDate}%0AEvent Type: ${formData.eventType}%0APackage: ${formData.selectedPackage}%0AMessage: ${formData.message}`;
-    window.open(`https://wa.me/201000000000?text=${msg}`, "_blank");
+    const msg = `*New Booking Request*%0A%0AName: ${formData.name}%0APhone: ${formData.phone}%0AEmail: ${formData.email}%0AEvent Date: ${formData.eventDate}%0AEvent Type: ${formData.eventType}%0APackage: ${formData.selectedPackage}%0AMessage: ${formData.message}`;
+    window.open(`https://wa.me/201025442511?text=${msg}`, "_blank");
     setSubmitted(true);
   };
 
